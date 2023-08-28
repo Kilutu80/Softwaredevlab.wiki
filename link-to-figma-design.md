@@ -1,1 +1,1 @@
-https://www.figma.com/proto/hC8ARdRNp38qi93dIoc36P/online-banking?page-id=0%3A1&type=design&node-id=45-114&viewport=2229%2C1563%2C0.5&t=jivAtOar14hTxXjb-1&scaling=scale-down&starting-point-node-id=58%3A2&mode=design
+https://www.figma.com/proto/hC8ARdRNp38qi93dIoc36P/online-banking?page-id=0%3A1&type=design&node-id=58-2&viewport=2229%2C1563%2C0.5&t=jivAtOar14hTxXjb-1&scaling=scale-down&starting-point-node-id=58%3A2&mode=design
