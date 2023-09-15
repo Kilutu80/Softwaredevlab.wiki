@@ -3,7 +3,7 @@ ONLINE BANKING SYSTEM
 PROJECT DESCRIPTION:
 ***
 
-* Online banking system is an application designed to provide users with convenient and secure access to their financial accounts and transactions.it allows users to perform various banking operations; such as checking account balances, transferring funds, paying bills, taking loans, buying airtime and managing personal information, all from the comfort of their own homes or offices. The system offers a user-friendly interface, enhancing the customers experience and ensuring the security of financial data.
+* Apana online banking system is an application designed to provide users with convenient and secure access to their financial accounts and transactions.it allows users to perform various banking operations; such as checking account balances, transferring funds, paying bills, taking loans, buying airtime and managing personal information, all from the comfort of their own homes or offices. The system offers a user-friendly interface, enhancing the customers experience and ensuring the security of financial data.
 
 PROBLEM STATEMENT:
 * This app addresses the common challenges faced by traditional banking methods, including long queues, limited access to branches and time-consuming manual processes. By offering an online platform, the app allows customers to manage their finances efficiently, eliminating the need for physical visits to the banks. It aims to enhance convenience, save time and empower users to have better control over their financial activities.
